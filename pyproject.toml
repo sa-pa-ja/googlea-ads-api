@@ -1,0 +1,12 @@
+[project]
+name = "google-ads-api-gpn"
+version = "0.1.0"
+description = "Professional Google Ads API integration built with Python and UV"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-ads>=29.0.0",
+    "google-auth-httplib2>=0.3.0",
+    "google-auth-oauthlib>=1.2.4",
+    "ruff>=0.14.14",
+]
